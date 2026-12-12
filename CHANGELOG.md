@@ -1,5 +1,9 @@
 ## CRISPIN development version
 
+## CRISPIN 1.3.1
+
+- Fix `Permission denied` when running the bundled `bin/crispin` launcher from a pip installation. (#93, @kelly-sovacool)
+
 ## CRISPIN 1.3.0
 
 - Pin `ccbr_tools` to v0.7. (#86, @kelly-sovacool)
